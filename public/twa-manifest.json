@@ -1,0 +1,30 @@
+{
+  "packageId": "com.lixonodia.app",
+  "name": "Lixo no Dia — Coleta e Reciclagem",
+  "launcherName": "Lixo no Dia",
+  "themeColor": "#059669",
+  "navigationColor": "#059669",
+  "backgroundColor": "#ffffff",
+  "startUrl": "/",
+  "iconUrl": "/pwa-512x512.png",
+  "maskableIconUrl": "/pwa-maskable-512x512.png",
+  "appVersionCode": 1,
+  "appVersionName": "1.0.0",
+  "features": {
+    "playBilling": {
+      "enabled": false
+    },
+    "locationDelegation": {
+      "enabled": true
+    }
+  },
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableNotifications": true,
+  "minSdkVersion": 21,
+  "targetSdkVersion": 34,
+  "signing": {
+    "scheme": "v2+v3"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Lixo no Dia",
+  "description": "Descubra os dias e horários da coleta de lixo na sua rua, bairro e cidade. Calendário inteligente de resíduos comuns, recicláveis e especiais, radar da coleta, guia de reciclagem e lembretes.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
